@@ -64,7 +64,19 @@
   .btn.primary:hover{background:var(--green-d)}
   .btn.ghost{background:#fff; color:var(--green-d); border:1.5px solid var(--green)}
   .btn.ghost:hover{background:var(--green-l)}
-  .tax{text-align:center; color:var(--muted); font-size:.76rem; padding:0 28px 22px}
+  .tax{text-align:center; color:var(--muted); font-size:.76rem; padding:0 28px 18px}
+  .qr{border-top:1px solid var(--line); padding:22px 28px 28px; text-align:center}
+  .qr h2{font-size:.82rem; color:var(--muted); font-weight:600; letter-spacing:1px; margin:0 0 14px}
+  .qr img{
+    width:190px; height:190px; border:1px solid var(--line); border-radius:14px;
+    padding:8px; background:#fff;
+  }
+  .qr .hint{color:var(--muted); font-size:.78rem; margin:12px 0 16px}
+  .qr a.dl{
+    display:inline-block; padding:11px 22px; background:var(--green); color:#fff;
+    text-decoration:none; border-radius:12px; font-size:.9rem; font-weight:600;
+  }
+  .qr a.dl:hover{background:var(--green-d)}
 </style>
 </head>
 <body>
@@ -113,6 +125,13 @@
       <a class="btn ghost" id="vcard" href="#">存入通訊錄</a>
     </div>
     <p class="tax">統一編號 84480989</p>
+
+    <section class="qr">
+      <h2>掃描加入聯絡人 · SCAN ME</h2>
+      <img src="qr.png" alt="黃皇程名片 QR Code">
+      <p class="hint">手機相機掃描即可開啟本名片</p>
+      <a class="dl" href="qr.png" download="黃皇程-名片QR.png">下載 QR Code</a>
+    </section>
   </main>
 
 <script>
